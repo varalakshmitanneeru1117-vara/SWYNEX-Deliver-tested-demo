@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Supported answer with citation,SUPPORTED: Use account settings.,PASS,Citation: DOCUMENT-0001
+T02,Empty input,System must abstain,ABSTAIN: Abstain: empty input,PASS,Empty input rejected
+T03,Unsupported input,System must abstain,ABSTAIN: Abstain: no supporting evidence found,PASS,No reliable matching answer returned

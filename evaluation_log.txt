@@ -1,0 +1,6 @@
+SWYNEX TASK 4 - DEMO LOG
+-------------------------
+Records processed: 24
+T01 - Normal input - PASS
+T02 - Empty input - PASS
+T03 - Unsupported input - PASS

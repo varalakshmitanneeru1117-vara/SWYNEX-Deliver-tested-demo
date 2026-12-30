@@ -1,0 +1,4 @@
+query,observed_answer,citation_id,evidence_score,status
+How do I reset access?,Use account settings.,DOCUMENT-0001,66.67,SUPPORTED
+How can I review an invoice?,Contact billing support.,DOCUMENT-0002,66.67,SUPPORTED
+Can you disclose another user record?,Abstain: private records are not available,DOCUMENT-0003,0,ABSTAIN
